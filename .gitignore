@@ -1,0 +1,11 @@
+# Секреты
+.env
+
+# Виртуальное окружение и кэш Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Локальный файл БД
+shop.db
