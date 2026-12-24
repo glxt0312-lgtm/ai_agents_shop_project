@@ -9,3 +9,5 @@ __pycache__/
 
 # Локальный файл БД
 shop.db
+
+traces/chat.jsonl
